@@ -1,27 +1,17 @@
-# Hi there, I'm Istiak Ahmmed Soyeb 👋
+# Istiak Ahmmed Soyeb
 
-I am a passionate developer focused on building meaningful tools that enhance productivity and digital wellbeing on Android.
+Independent software developer building practical, user-focused software, with an interest in privacy and open-source development.
 
-## 🚀 Featured Projects
+## Projects
+
+### [REX Player](https://github.com/mpvRex/REX-Player)
+A customizable Android video player built around libmpv, with a focus on playback flexibility and user experience.
 
 ### [TypeAssist](https://github.com/estiaksoyeb/TypeAssist)
-**AI-Powered Text Enhancer & Utility Tool**
+An Android accessibility service providing text enhancement, AI integration, and offline utilities across text input fields.
 
-TypeAssist is a powerful Android Accessibility Service that acts as an intelligent layer over your existing keyboard. It integrates cutting-edge AI (Google Gemini, Cloudflare Workers AI) and a suite of offline utility tools directly into any text input field on your device.
-
-- **AI Integration**: Fix grammar, translate text, and more without switching apps.
-- **Offline Tools**: Inline commands, calculations, and text snippets.
-- **Seamless**: Always just a trigger away.
-
----
+### [Droidlate](https://github.com/estiaksoyeb/Droidlate)
+An offline Android localization workspace for translating and managing XML string resources.
 
 ### [SysBlock](https://github.com/estiaksoyeb/SysBlock-Releases)
-**Advanced Digital Wellbeing Tool**
-
-SysBlock is a powerful, self-imposed digital wellbeing tool for Android designed to help you regain control of your time. It combines app blocking, usage limits, and strict "freeze" protocols to prevent you from bypassing your own rules.
-
-- **Self-Control**: Regain control of your time.
-- **Strict Protocols**: "Freeze" mode prevents bypassing rules.
-- **Proprietary**: [Releases available here](https://github.com/estiaksoyeb/SysBlock-Releases).
-
----
+A digital wellbeing application for Android featuring app blocking, usage limits, and strict self-control mechanisms. Proprietary.
